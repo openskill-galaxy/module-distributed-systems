@@ -5,11 +5,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002944",
-      "ds-q-001822",
-      "ds-q-001334"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -29,11 +25,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002083",
-      "ds-q-003287",
-      "ds-q-001041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -53,11 +45,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000025",
-      "ds-q-000005",
-      "ds-q-002952"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -77,11 +65,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001058",
-      "ds-q-001580",
-      "ds-q-003538"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -101,11 +85,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000863",
-      "ds-q-002925",
-      "ds-q-001013"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -125,11 +105,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002233",
-      "ds-q-000585",
-      "ds-q-002391"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -149,11 +125,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000642",
-      "ds-q-001813",
-      "ds-q-000404"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -173,11 +145,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001146",
-      "ds-q-001390",
-      "ds-q-003449"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -197,11 +165,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002084",
-      "ds-q-003469",
-      "ds-q-003654"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -221,11 +185,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003568",
-      "ds-q-003542",
-      "ds-q-001481"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -245,11 +205,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000972",
-      "ds-q-000919",
-      "ds-q-003409"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -269,11 +225,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002497",
-      "ds-q-000043",
-      "ds-q-002545"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -293,11 +245,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002558",
-      "ds-q-003167",
-      "ds-q-002846"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -317,11 +265,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001644",
-      "ds-q-002646",
-      "ds-q-001649"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -341,11 +285,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002063",
-      "ds-q-000725",
-      "ds-q-003139"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -365,11 +305,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001342",
-      "ds-q-000383",
-      "ds-q-002390"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -389,11 +325,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000839",
-      "ds-q-000740",
-      "ds-q-000816"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -413,11 +345,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002468",
-      "ds-q-003587",
-      "ds-q-000566"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -437,11 +365,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000637",
-      "ds-q-003132",
-      "ds-q-000379"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -461,11 +385,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001130",
-      "ds-q-000031",
-      "ds-q-002842"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -485,11 +405,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000659",
-      "ds-q-000004",
-      "ds-q-001872"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -509,11 +425,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000771",
-      "ds-q-002385",
-      "ds-q-000543"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -533,11 +445,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002491",
-      "ds-q-002292",
-      "ds-q-003541"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -557,11 +465,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003544",
-      "ds-q-002238",
-      "ds-q-000112"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -581,11 +485,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003535",
-      "ds-q-001535",
-      "ds-q-000872"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -605,11 +505,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000700",
-      "ds-q-003688",
-      "ds-q-000389"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -629,11 +525,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002002",
-      "ds-q-000725",
-      "ds-q-002713"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -653,11 +545,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002376",
-      "ds-q-001667",
-      "ds-q-001988"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -677,11 +565,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003235",
-      "ds-q-002546",
-      "ds-q-000447"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -701,11 +585,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000300",
-      "ds-q-001297",
-      "ds-q-002759"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -725,11 +605,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000842",
-      "ds-q-000616",
-      "ds-q-001219"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -749,11 +625,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002983",
-      "ds-q-001688",
-      "ds-q-000429"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -773,11 +645,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002900",
-      "ds-q-003373",
-      "ds-q-002694"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -797,11 +665,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002398",
-      "ds-q-000198",
-      "ds-q-000223"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -821,11 +685,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001196",
-      "ds-q-001653",
-      "ds-q-001253"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -845,11 +705,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002345",
-      "ds-q-003335",
-      "ds-q-001642"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -869,11 +725,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002364",
-      "ds-q-003163",
-      "ds-q-001194"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -893,11 +745,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002922",
-      "ds-q-000814",
-      "ds-q-001732"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -917,11 +765,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003283",
-      "ds-q-002659",
-      "ds-q-000232"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -941,11 +785,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000190",
-      "ds-q-001045",
-      "ds-q-000636"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -965,11 +805,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003621",
-      "ds-q-001951",
-      "ds-q-002207"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -989,11 +825,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001982",
-      "ds-q-000600",
-      "ds-q-002818"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000584",
-      "ds-q-001889",
-      "ds-q-001133"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000434",
-      "ds-q-003125",
-      "ds-q-002315"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003581",
-      "ds-q-000975",
-      "ds-q-003201"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001097",
-      "ds-q-000634",
-      "ds-q-003045"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000783",
-      "ds-q-002371",
-      "ds-q-001183"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003383",
-      "ds-q-000594",
-      "ds-q-001827"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002835",
-      "ds-q-000500",
-      "ds-q-001575"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002930",
-      "ds-q-002783",
-      "ds-q-000390"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002141",
-      "ds-q-001893",
-      "ds-q-003216"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002522",
-      "ds-q-000870",
-      "ds-q-002410"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000135",
-      "ds-q-001140",
-      "ds-q-001899"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002426",
-      "ds-q-001748",
-      "ds-q-003572"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001690",
-      "ds-q-002055",
-      "ds-q-001967"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001496",
-      "ds-q-002871",
-      "ds-q-001461"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002732",
-      "ds-q-001634",
-      "ds-q-001291"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001210",
-      "ds-q-001466",
-      "ds-q-001819"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000551",
-      "ds-q-002286",
-      "ds-q-002804"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001933",
-      "ds-q-003233",
-      "ds-q-002853"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000562",
-      "ds-q-000329",
-      "ds-q-001140"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002121",
-      "ds-q-002172",
-      "ds-q-003418"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002159",
-      "ds-q-003337",
-      "ds-q-000170"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002929",
-      "ds-q-001553",
-      "ds-q-000877"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001959",
-      "ds-q-001643",
-      "ds-q-002911"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002488",
-      "ds-q-002527",
-      "ds-q-000833"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003237",
-      "ds-q-000261",
-      "ds-q-002271"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000684",
-      "ds-q-000371",
-      "ds-q-001175"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003350",
-      "ds-q-001697",
-      "ds-q-001982"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-003206",
-      "ds-q-002716",
-      "ds-q-000279"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000984",
-      "ds-q-002723",
-      "ds-q-002706"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000780",
-      "ds-q-000945",
-      "ds-q-001246"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-001087",
-      "ds-q-003241",
-      "ds-q-000592"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002840",
-      "ds-q-001438",
-      "ds-q-000238"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000578",
-      "ds-q-001177",
-      "ds-q-003420"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002025",
-      "ds-q-003396",
-      "ds-q-001815"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002613",
-      "ds-q-003210",
-      "ds-q-000507"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000447",
-      "ds-q-002724",
-      "ds-q-001086"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-000230",
-      "ds-q-002468",
-      "ds-q-000959"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "ds-q-002114",
-      "ds-q-002842",
-      "ds-q-000228"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003159",
-      "ds-q-001554",
-      "ds-q-001832"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000247",
-      "ds-q-000152",
-      "ds-q-001688"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001804",
-      "ds-q-001906",
-      "ds-q-002000"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000584",
-      "ds-q-000536",
-      "ds-q-000396"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002525",
-      "ds-q-003307",
-      "ds-q-000741"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001497",
-      "ds-q-000675",
-      "ds-q-000493"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001513",
-      "ds-q-000727",
-      "ds-q-002530"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002287",
-      "ds-q-001648",
-      "ds-q-000854"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001564",
-      "ds-q-000710",
-      "ds-q-000951"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002589",
-      "ds-q-003584",
-      "ds-q-000763"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001648",
-      "ds-q-000383",
-      "ds-q-003588"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001231",
-      "ds-q-002035",
-      "ds-q-002392"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003511",
-      "ds-q-000438",
-      "ds-q-002930"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003688",
-      "ds-q-001250",
-      "ds-q-003587"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002780",
-      "ds-q-000008",
-      "ds-q-003252"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002158",
-      "ds-q-000037",
-      "ds-q-002607"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003146",
-      "ds-q-002297",
-      "ds-q-003266"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001619",
-      "ds-q-000456",
-      "ds-q-002963"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001957",
-      "ds-q-002411",
-      "ds-q-000568"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000171",
-      "ds-q-003201",
-      "ds-q-002027"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002196",
-      "ds-q-003259",
-      "ds-q-002042"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002074",
-      "ds-q-001889",
-      "ds-q-002296"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001559",
-      "ds-q-003090",
-      "ds-q-003396"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001208",
-      "ds-q-002394",
-      "ds-q-001113"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000891",
-      "ds-q-001916",
-      "ds-q-002415"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003063",
-      "ds-q-000484",
-      "ds-q-000683"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002360",
-      "ds-q-003012",
-      "ds-q-002171"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000074",
-      "ds-q-001283",
-      "ds-q-002649"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001618",
-      "ds-q-000893",
-      "ds-q-001239"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000511",
-      "ds-q-000897",
-      "ds-q-003289"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002586",
-      "ds-q-001860",
-      "ds-q-003393"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002625",
-      "ds-q-000571",
-      "ds-q-000236"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001201",
-      "ds-q-001576",
-      "ds-q-001335"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001215",
-      "ds-q-001816",
-      "ds-q-002327"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002220",
-      "ds-q-002979",
-      "ds-q-001033"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000559",
-      "ds-q-002173",
-      "ds-q-001099"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000672",
-      "ds-q-000594",
-      "ds-q-002679"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002240",
-      "ds-q-001571",
-      "ds-q-000831"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000431",
-      "ds-q-002464",
-      "ds-q-000724"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001536",
-      "ds-q-003211",
-      "ds-q-002321"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002750",
-      "ds-q-001491",
-      "ds-q-002136"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003112",
-      "ds-q-003607",
-      "ds-q-000198"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000274",
-      "ds-q-001059",
-      "ds-q-003322"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003170",
-      "ds-q-001965",
-      "ds-q-000402"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000898",
-      "ds-q-002088",
-      "ds-q-003456"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002392",
-      "ds-q-002365",
-      "ds-q-003480"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003317",
-      "ds-q-003357",
-      "ds-q-000702"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003642",
-      "ds-q-000204",
-      "ds-q-000657"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001303",
-      "ds-q-002564",
-      "ds-q-000563"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003348",
-      "ds-q-001886",
-      "ds-q-000429"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003456",
-      "ds-q-001620",
-      "ds-q-000395"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003569",
-      "ds-q-001360",
-      "ds-q-002404"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001392",
-      "ds-q-000543",
-      "ds-q-001965"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000724",
-      "ds-q-000936",
-      "ds-q-000292"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002166",
-      "ds-q-002946",
-      "ds-q-000883"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002927",
-      "ds-q-000373",
-      "ds-q-001166"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001481",
-      "ds-q-002779",
-      "ds-q-001014"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001768",
-      "ds-q-001632",
-      "ds-q-003656"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002804",
-      "ds-q-001817",
-      "ds-q-003050"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000990",
-      "ds-q-000492",
-      "ds-q-002234"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001301",
-      "ds-q-002518",
-      "ds-q-000624"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002553",
-      "ds-q-003260",
-      "ds-q-001680"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000481",
-      "ds-q-000874",
-      "ds-q-001673"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002872",
-      "ds-q-000595",
-      "ds-q-003144"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001132",
-      "ds-q-001139",
-      "ds-q-002295"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000120",
-      "ds-q-002783",
-      "ds-q-001836"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-003037",
-      "ds-q-001410",
-      "ds-q-000137"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000890",
-      "ds-q-001743",
-      "ds-q-000873"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001152",
-      "ds-q-002282",
-      "ds-q-000220"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002994",
-      "ds-q-001113",
-      "ds-q-000190"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002952",
-      "ds-q-003453",
-      "ds-q-003142"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000054",
-      "ds-q-001630",
-      "ds-q-001034"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000607",
-      "ds-q-003419",
-      "ds-q-000205"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000213",
-      "ds-q-000898",
-      "ds-q-002409"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002583",
-      "ds-q-002357",
-      "ds-q-002252"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-001225",
-      "ds-q-000005",
-      "ds-q-001667"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000777",
-      "ds-q-000003",
-      "ds-q-001297"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000047",
-      "ds-q-000852",
-      "ds-q-003435"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-002784",
-      "ds-q-000982",
-      "ds-q-000774"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "ds-q-000617",
-      "ds-q-000326",
-      "ds-q-003161"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002271",
-      "ds-q-001161",
-      "ds-q-000334"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001454",
-      "ds-q-001368",
-      "ds-q-003208"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001099",
-      "ds-q-002127",
-      "ds-q-002590"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001062",
-      "ds-q-000732",
-      "ds-q-001815"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000651",
-      "ds-q-002595",
-      "ds-q-002659"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001659",
-      "ds-q-000323",
-      "ds-q-002225"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001296",
-      "ds-q-003683",
-      "ds-q-003043"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001754",
-      "ds-q-000002",
-      "ds-q-000073"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001981",
-      "ds-q-000442",
-      "ds-q-000138"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001400",
-      "ds-q-001487",
-      "ds-q-002900"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000102",
-      "ds-q-001433",
-      "ds-q-000843"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002805",
-      "ds-q-002100",
-      "ds-q-001991"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003171",
-      "ds-q-000789",
-      "ds-q-002421"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001119",
-      "ds-q-000146",
-      "ds-q-001157"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002643",
-      "ds-q-000560",
-      "ds-q-003604"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000346",
-      "ds-q-000035",
-      "ds-q-000920"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001322",
-      "ds-q-001102",
-      "ds-q-000700"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001508",
-      "ds-q-000508",
-      "ds-q-002946"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001403",
-      "ds-q-002894",
-      "ds-q-001765"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001312",
-      "ds-q-001592",
-      "ds-q-002065"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000407",
-      "ds-q-001922",
-      "ds-q-002144"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002348",
-      "ds-q-001073",
-      "ds-q-002660"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002037",
-      "ds-q-003673",
-      "ds-q-001166"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003222",
-      "ds-q-001496",
-      "ds-q-003423"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001608",
-      "ds-q-000536",
-      "ds-q-003247"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001636",
-      "ds-q-003550",
-      "ds-q-002452"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003095",
-      "ds-q-003517",
-      "ds-q-002294"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000923",
-      "ds-q-003338",
-      "ds-q-001873"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001126",
-      "ds-q-000057",
-      "ds-q-003317"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000936",
-      "ds-q-003122",
-      "ds-q-002027"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002598",
-      "ds-q-000439",
-      "ds-q-003135"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003345",
-      "ds-q-000192",
-      "ds-q-000453"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000769",
-      "ds-q-001328",
-      "ds-q-003001"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002056",
-      "ds-q-002981",
-      "ds-q-002357"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002651",
-      "ds-q-002679",
-      "ds-q-001666"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003550",
-      "ds-q-003604",
-      "ds-q-001041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003695",
-      "ds-q-001479",
-      "ds-q-000535"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002289",
-      "ds-q-002227",
-      "ds-q-000442"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002691",
-      "ds-q-002695",
-      "ds-q-000797"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001705",
-      "ds-q-003434",
-      "ds-q-001933"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000412",
-      "ds-q-002450",
-      "ds-q-000566"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003252",
-      "ds-q-001036",
-      "ds-q-002340"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003094",
-      "ds-q-002351",
-      "ds-q-001137"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002356",
-      "ds-q-000732",
-      "ds-q-001544"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002438",
-      "ds-q-001569",
-      "ds-q-001289"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003406",
-      "ds-q-001569",
-      "ds-q-003274"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000956",
-      "ds-q-000525",
-      "ds-q-001857"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003627",
-      "ds-q-002623",
-      "ds-q-002686"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001069",
-      "ds-q-001076",
-      "ds-q-000683"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002970",
-      "ds-q-000217",
-      "ds-q-001089"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003230",
-      "ds-q-000839",
-      "ds-q-000271"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003191",
-      "ds-q-001613",
-      "ds-q-001557"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001265",
-      "ds-q-002815",
-      "ds-q-001303"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003280",
-      "ds-q-002139",
-      "ds-q-002042"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002730",
-      "ds-q-001892",
-      "ds-q-002563"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000409",
-      "ds-q-002808",
-      "ds-q-002240"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001454",
-      "ds-q-001763",
-      "ds-q-003105"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001737",
-      "ds-q-001445",
-      "ds-q-000008"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001618",
-      "ds-q-000351",
-      "ds-q-001862"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001775",
-      "ds-q-000652",
-      "ds-q-001405"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001491",
-      "ds-q-001233",
-      "ds-q-000632"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001325",
-      "ds-q-002278",
-      "ds-q-003637"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002469",
-      "ds-q-001466",
-      "ds-q-002383"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000127",
-      "ds-q-002769",
-      "ds-q-003174"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003122",
-      "ds-q-001061",
-      "ds-q-002846"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000254",
-      "ds-q-002411",
-      "ds-q-002815"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002967",
-      "ds-q-001492",
-      "ds-q-000934"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001718",
-      "ds-q-003338",
-      "ds-q-000871"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000568",
-      "ds-q-001240",
-      "ds-q-003646"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002907",
-      "ds-q-002980",
-      "ds-q-002455"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001146",
-      "ds-q-003685",
-      "ds-q-003524"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001247",
-      "ds-q-003190",
-      "ds-q-002931"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001756",
-      "ds-q-001714",
-      "ds-q-002503"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003403",
-      "ds-q-001917",
-      "ds-q-001887"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002036",
-      "ds-q-001509",
-      "ds-q-001846"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002142",
-      "ds-q-001403",
-      "ds-q-001273"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000905",
-      "ds-q-001267",
-      "ds-q-000109"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000482",
-      "ds-q-002425",
-      "ds-q-002907"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003340",
-      "ds-q-003372",
-      "ds-q-002197"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002015",
-      "ds-q-002429",
-      "ds-q-001487"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003384",
-      "ds-q-001097",
-      "ds-q-003019"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过分布式事务掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001885",
-      "ds-q-001438",
-      "ds-q-001526"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式事务"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过Saga掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002542",
-      "ds-q-001440",
-      "ds-q-001654"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Saga"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过Outbox掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002069",
-      "ds-q-000923",
-      "ds-q-003552"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Outbox"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过故障转移掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000392",
-      "ds-q-000961",
-      "ds-q-001900"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "故障转移"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过容灾恢复掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002354",
-      "ds-q-003025",
-      "ds-q-003604"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容灾恢复"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过DS面试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002096",
-      "ds-q-000469",
-      "ds-q-001311"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "DS面试"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过分布式锁掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-002508",
-      "ds-q-001454",
-      "ds-q-003016"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分布式锁"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过库存扣减掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003084",
-      "ds-q-002409",
-      "ds-q-002847"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "库存扣减"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过订单状态一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000880",
-      "ds-q-002875",
-      "ds-q-003017"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单状态一致性"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过支付回调一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000586",
-      "ds-q-001205",
-      "ds-q-002353"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "支付回调一致性"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过缓存一致性掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001667",
-      "ds-q-000903",
-      "ds-q-003678"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缓存一致性"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过分库分表路由掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000055",
-      "ds-q-001939",
-      "ds-q-000013"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "分库分表路由"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过一致性哈希掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000999",
-      "ds-q-003460",
-      "ds-q-001141"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "一致性哈希"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过主从复制延迟掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003653",
-      "ds-q-003020",
-      "ds-q-001047"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "主从复制延迟"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过RaftLeader选举掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-001222",
-      "ds-q-000242",
-      "ds-q-000578"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RaftLeader选举"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过服务发现掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000131",
-      "ds-q-002378",
-      "ds-q-001871"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "服务发现"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过配置中心掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003611",
-      "ds-q-003226",
-      "ds-q-002927"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置中心"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过脑裂掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-000961",
-      "ds-q-000935",
-      "ds-q-000288"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "脑裂"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过幂等重试掌握DS",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "ds-q-003565",
-      "ds-q-003411",
-      "ds-q-002649"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "幂等重试"
     ],
