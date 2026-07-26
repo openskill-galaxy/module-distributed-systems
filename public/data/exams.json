@@ -1,31 +1,63 @@
 [
   {
     "id": "mod-distributed-systems-exam-1",
-    "slug": "final-exam",
-    "title": "分布式系统基础 核心期末综合自测",
-    "summary": "全面检验您对 分布式系统基础 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "分布式系统基础入门测评",
+    "summary": "覆盖 CAP、一致性模型、幂等性与一致性哈希等核心概念的入门摸底卷。",
     "difficulty": "easy",
     "questionIds": [
       "mod-distributed-systems-q-1",
-      "mod-distributed-systems-q-2",
-      "mod-distributed-systems-q-3",
-      "mod-distributed-systems-q-4",
       "mod-distributed-systems-q-5",
-      "mod-distributed-systems-q-6"
+      "mod-distributed-systems-q-7",
+      "mod-distributed-systems-q-8",
+      "mod-distributed-systems-q-13",
+      "mod-distributed-systems-q-19",
+      "mod-distributed-systems-q-21",
+      "mod-distributed-systems-q-24"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-distributed-systems-exam-2",
-    "slug": "basic-exam",
-    "title": "分布式系统基础 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "分布式系统进阶强化训练",
+    "summary": "聚焦共识选举、分布式事务、脑裂防护与 Gossip 协议等中阶主题的强化练习卷。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-distributed-systems-q-1",
       "mod-distributed-systems-q-2",
-      "mod-distributed-systems-q-3"
+      "mod-distributed-systems-q-3",
+      "mod-distributed-systems-q-9",
+      "mod-distributed-systems-q-10",
+      "mod-distributed-systems-q-11",
+      "mod-distributed-systems-q-12",
+      "mod-distributed-systems-q-15",
+      "mod-distributed-systems-q-17",
+      "mod-distributed-systems-q-20",
+      "mod-distributed-systems-q-22"
+    ],
+    "timeLimitMinutes": 20,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-distributed-systems-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "分布式系统综合模拟考试",
+    "summary": "包含 Quorum 推算、Lamport 时钟、Raft 提交规则等难点的全真综合模拟卷。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-distributed-systems-q-2",
+      "mod-distributed-systems-q-4",
+      "mod-distributed-systems-q-6",
+      "mod-distributed-systems-q-9",
+      "mod-distributed-systems-q-10",
+      "mod-distributed-systems-q-11",
+      "mod-distributed-systems-q-14",
+      "mod-distributed-systems-q-16",
+      "mod-distributed-systems-q-18",
+      "mod-distributed-systems-q-20",
+      "mod-distributed-systems-q-22",
+      "mod-distributed-systems-q-23"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
