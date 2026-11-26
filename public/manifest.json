@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "分布式系统基础",
+  "name": "OpenSkill Galaxy — 分布式系统基础",
+  "description": "面向后端架构和高并发系统学习者的分布式系统CAPBASE一致性模型复制分片Raft分布式事务分布式锁服务发现容错与工程实践训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-distributed-systems/",
+  "scope": "/module-distributed-systems/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

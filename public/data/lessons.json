@@ -3,66 +3,98 @@
     "id": "mod-distributed-systems-l-1",
     "courseId": "mod-distributed-systems-c-1",
     "order": 1,
-    "title": "分布式系统基础 环境依赖搭建与运行机制",
+    "title": "网络分区与一致性保证",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# 分布式系统基础 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `分布式系统基础` 的开发实践中，`分布式系统基础 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 分布式系统基础 生产实践示例\nconsole.log(\"Initializing 分布式系统基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括CAP定理、理论基础、网络分区。",
+    "contentMarkdown": "## 例题1 · 理论基础\n\n根据 CAP 定理，当网络分区（Partition）实际发生时，分布式系统必须在哪两者之间做出取舍？\n\n- A. 一致性（Consistency）与可用性（Availability）\n- B. 性能与安全性\n- C. 吞吐量与延迟\n- D. 扩展性与成本\n\n**参考答案**　A\n\nCAP 定理指出：在网络分区不可避免的前提下，系统无法同时保证强一致性和完全可用性。分区发生时，要么拒绝部分请求以保证各节点数据一致（CP，如 ZooKeeper、etcd），要么继续响应但可能返回旧数据（AP，如 Cassandra、Eureka）。P 不是可选项——跨网络的系统必须容忍分区，因此真正的取舍只在 C 与 A 之间。\n\n## 例题2 · 网络分区\n\n网络分区发生时，一个选择 CP 的系统会拒绝部分请求（牺牲可用性）来保证数据一致性。\n\n**参考答案**　正确\n\n正确。CP 系统在分区期间宁可让少数派一侧不可写甚至不可读，也不允许各分区独立更新造成数据分叉。典型如 ZooKeeper：失去多数派的分区会停止服务；etcd 的线性读也需要经过 leader 确认。与之相对，AP 系统（如 Dynamo 风格存储）分区期间继续服务，事后靠版本向量、读修复等手段收敛冲突。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-distributed-systems-q-1",
+      "mod-distributed-systems-q-19"
+    ]
   },
   {
     "id": "mod-distributed-systems-l-2",
     "courseId": "mod-distributed-systems-c-1",
     "order": 2,
-    "title": "分布式系统基础 配置文件覆盖与属性解析",
+    "title": "区分副本一致性与事件顺序",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# 分布式系统基础 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `分布式系统基础` 的开发实践中，`分布式系统基础 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 分布式系统基础 生产实践示例\nconsole.log(\"Initializing 分布式系统基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括一致性模型、理论基础、逻辑时钟、事件排序。",
+    "contentMarkdown": "## 例题1 · 理论基础\n\n关于强一致性（线性一致性）与最终一致性的区别，下列描述正确的是？\n\n- A. 强一致性下任何读操作都能看到最近一次成功写入；最终一致性只承诺停止更新后各副本经过一段时间会收敛到相同值\n- B. 最终一致性意味着数据最终会丢失\n- C. 强一致性系统不需要网络通信\n- D. 两者只是文档措辞不同，行为完全一样\n\n**参考答案**　A\n\n线性一致性要求系统表现得像只有一份数据、所有操作按全局实时顺序执行，读必见最新写，通常需要共识协议或主节点串行化，代价是延迟和可用性。最终一致性放松了实时性：更新会异步传播，中途可能读到旧值，但不再有新写入时副本终将收敛（如 DNS、Dynamo 风格存储）。它与丢数据无关（B 错误）；强一致恰恰需要更多网络协调（C 错误）。\n\n## 例题2 · 事件排序\n\n关于 Lamport 逻辑时钟，下列说法正确的是？\n\n- A. 若事件 a 发生在事件 b 之前（a→b），则 C(a)<C(b)；但 C(a)<C(b) 不能反推出 a→b\n- B. C(a)<C(b) 当且仅当 a→b，两者完全等价\n- C. Lamport 时钟能判断任意两个事件是否并发\n- D. Lamport 时钟依赖各节点物理时钟严格同步\n\n**参考答案**　A\n\nLamport 时钟只保证单向蕴含：happened-before 关系成立则时钟值有序，但两个并发事件的时钟值也存在大小关系，因此无法从 C(a)<C(b) 反推因果，也无法识别并发（识别并发需要向量时钟，B、C 错误）。它的规则是本地事件递增计数、消息携带时间戳、接收方取 max 后加一，完全不依赖物理时钟同步（D 错误）。",
+    "knowledgePoints": [
+      "ds-kp-0014"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-distributed-systems-q-7",
+      "mod-distributed-systems-q-6"
+    ]
   },
   {
     "id": "mod-distributed-systems-l-3",
     "courseId": "mod-distributed-systems-c-2",
     "order": 1,
-    "title": "分布式系统基础 API 接口规范与数据通信",
+    "title": "Raft 的选举与日志复制",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# 分布式系统基础 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `分布式系统基础` 的开发实践中，`分布式系统基础 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 分布式系统基础 生产实践示例\nconsole.log(\"Initializing 分布式系统基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括Raft、leader选举、日志复制。",
+    "contentMarkdown": "## 例题1 · leader选举\n\nRaft 协议的 leader 选举中，follower 收到候选人的投票请求（RequestVote）后，在满足什么条件时才会投票给它？\n\n- A. 候选人任期不小于自己，本任期内尚未投过票，且候选人的日志至少和自己一样新\n- B. 候选人的节点编号比自己大即可\n- C. 只要先收到谁的请求就投给谁，与日志无关\n- D. 候选人必须持有上一任 leader 签发的授权证书\n\n**参考答案**　A\n\nRaft 投票有三重约束：候选人 term 不能落后；每个节点在同一任期只能投一票（先到先得，但前提是通过检查）；候选人最后一条日志的 (term, index) 必须不落后于投票者——这条选举限制保证了新 leader 一定包含所有已提交的日志。B 是某些自定义选主里的比大小逻辑；C 漏掉了日志新旧检查；D 是虚构机制。\n\n## 例题2 · 日志复制\n\nRaft 中，leader 何时可以把某条日志条目标记为已提交（committed）？\n\n- A. 该条目已复制到多数节点，且它属于当前任期（旧任期条目只能随当前任期条目间接提交）\n- B. 只要写入 leader 本地磁盘即可提交\n- C. 必须等全部节点都确认后才能提交\n- D. 任意旧任期条目只要复制到多数节点就可直接提交\n\n**参考答案**　A\n\n提交条件是多数派复制，但 Raft 论文（图 8 场景）特别指出：leader 不能仅凭副本数直接提交前任任期的条目，否则该条目仍可能被后来的 leader 覆盖导致已提交数据丢失；正确做法是提交一条当前任期的条目，借日志匹配特性把之前的条目一并提交（D 正是这个反例，B 缺少多数派确认，C 把多数派误当成全体，会让任一节点故障阻塞整个系统）。",
+    "knowledgePoints": [
+      "ds-kp-0007"
+    ],
+    "estimatedMinutes": 14,
+    "practiceQuestionIds": [
+      "mod-distributed-systems-q-2",
+      "mod-distributed-systems-q-14"
+    ]
   },
   {
     "id": "mod-distributed-systems-l-4",
     "courseId": "mod-distributed-systems-c-2",
     "order": 2,
-    "title": "分布式系统基础 核心控制器与数据校验机制",
+    "title": "副本读写的 Quorum 条件",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# 分布式系统基础 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `分布式系统基础` 的开发实践中，`分布式系统基础 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 分布式系统基础 生产实践示例\nconsole.log(\"Initializing 分布式系统基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括Quorum、副本一致性。",
+    "contentMarkdown": "## 例题1 · 副本一致性\n\n某存储系统每份数据有 N=5 个副本，写操作需 W 个副本确认，读操作需读取 R 个副本。以下哪组配置能保证读操作一定能读到最新成功写入的数据（读写仲裁相交）？\n\n- A. W=3，R=3\n- B. W=2，R=2\n- C. W=1，R=1\n- D. W=2，R=3\n\n**参考答案**　A\n\nQuorum 机制要求 W+R>N，这样任意读集合与任意写集合必然至少有一个公共副本，读方通过版本号即可识别最新值。W=3、R=3 时 3+3=6>5 满足；B 是 2+2=4≤5，D 是 2+3=5≤5，都可能出现读写集合完全错开而读到旧值；C 更是 1+1=2≤5。另外 W>N/2 还能防止两次写并发地在不相交副本集上都“成功”。\n\n## 例题2 · 副本一致性\n\n多副本系统中，通过约束写确认副本数 W 与读取副本数 R 满足 W+R>N 来保证读写集合必然相交的机制，通常称为什么机制？\n\n**参考答案**　Quorum|quorum机制|法定人数|多数派仲裁|读写仲裁|NWR\n\n该机制称为 Quorum（法定人数/仲裁）机制，也常按参数记作 NWR 模型。W+R>N 保证任意读仲裁与写仲裁至少共享一个副本，读方比较版本即可取得最新值；再加上 W>N/2 可避免并发写在不相交集合上同时成功。Dynamo、Cassandra 等允许按请求调节 W/R，在一致性与延迟之间灵活权衡。",
+    "knowledgePoints": [
+      "ds-kp-0013"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-distributed-systems-q-4",
+      "mod-distributed-systems-q-23"
+    ]
   },
   {
     "id": "mod-distributed-systems-l-5",
     "courseId": "mod-distributed-systems-c-3",
     "order": 1,
-    "title": "分布式系统基础 缓存优化与垃圾回收调优",
+    "title": "分布式事务的提交与补偿",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# 分布式系统基础 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `分布式系统基础` 的开发实践中，`分布式系统基础 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 分布式系统基础 生产实践示例\nconsole.log(\"Initializing 分布式系统基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括分布式事务、2PC、Saga。",
+    "contentMarkdown": "## 例题1 · 2PC\n\n两阶段提交（2PC）协议最主要的缺陷是？\n\n- A. 协调者是单点，在第二阶段前崩溃会导致参与者长时间阻塞并持有资源锁\n- B. 无法保证任何场景下的数据一致性\n- C. 只支持两个参与者，无法扩展到更多节点\n- D. 只能用于读操作，不支持写事务\n\n**参考答案**　A\n\n2PC 中参与者在 prepare 成功后进入不确定状态，必须等待协调者的 commit/abort 指令。若协调者此时宕机，参与者既不敢提交也不敢回滚，只能阻塞并继续持有锁，严重影响并发；这就是 2PC 的同步阻塞与协调者单点问题（3PC、Paxos Commit 等都是针对性改进）。2PC 在无故障时能保证原子性（B 过于绝对）；参与者数量没有为二的限制（C 望文生义）；读写都支持（D 错误）。\n\n## 例题2 · Saga\n\nSaga 模式与 2PC 处理跨服务长事务的核心区别是？\n\n- A. Saga 把长事务拆成一串本地事务，每步立即提交，失败时执行补偿操作回退，不需要全程持有资源锁\n- B. Saga 通过全局锁把所有参与者冻结到事务结束\n- C. Saga 保证全程强隔离，不存在中间状态被外界看到的问题\n- D. Saga 只能用于单个数据库内部\n\n**参考答案**　A\n\nSaga 将业务流程拆为 T1..Tn 个本地事务，每个立即提交释放资源；若 Ti 失败则依次执行已完成步骤的补偿事务 C(i-1)..C1（如取消订单、退款）实现语义回滚，协调方式有编排（orchestration）和协同（choreography）两种。代价是牺牲隔离性——中间状态对外可见，需业务上容忍或加对策（C 错误）。它正是为跨服务场景设计的（D 错误），且与全局锁思路相反（B 错误）。",
+    "knowledgePoints": [
+      "ds-kp-0009"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-distributed-systems-q-3",
+      "mod-distributed-systems-q-10"
+    ]
   },
   {
     "id": "mod-distributed-systems-l-6",
     "courseId": "mod-distributed-systems-c-3",
     "order": 2,
-    "title": "分布式系统基础 可观测性日志与分布式链路监控",
+    "title": "消息重投与幂等设计",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# 分布式系统基础 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `分布式系统基础` 的开发实践中，`分布式系统基础 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 分布式系统基础 生产实践示例\nconsole.log(\"Initializing 分布式系统基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括消息队列、投递语义、幂等性、可靠性设计。",
+    "contentMarkdown": "## 例题1 · 幂等性\n\n消息队列承诺“至少一次（at-least-once）”投递语义，这对消费者端的直接要求是？\n\n- A. 消费逻辑必须做到幂等，因为同一条消息可能被重复投递\n- B. 无需任何处理，消息绝不会重复\n- C. 消费者必须比生产者先启动\n- D. 消费者只能单线程消费\n\n**参考答案**　A\n\n至少一次意味着宁可重发也不丢：消费者处理完但 ACK 丢失、消费超时重新入队等都会导致重复投递。因此消费端要用消息唯一 ID 去重表、数据库唯一约束或幂等的业务操作来吸收重复。“恰好一次”端到端语义很难纯靠中间件实现，通常就是至少一次投递加消费幂等的组合。B 描述的是不存在的免费午餐；C、D 与投递语义无关。\n\n## 例题2 · 可靠性设计\n\n接口幂等性（idempotency）指的是？\n\n- A. 同一操作执行一次和执行多次对系统状态的影响相同\n- B. 接口每秒能处理的最大请求数\n- C. 接口在高并发下不会出错\n- D. 接口的响应时间恒定不变\n\n**参考答案**　A\n\n幂等指重复执行不产生额外副作用，例如“把余额设为 100”天然幂等，而“余额加 10”不幂等。分布式系统中超时重试、消息重复投递不可避免，转账、下单等接口必须通过唯一请求号去重、数据库唯一约束、状态机检查等手段实现幂等，否则重试会造成重复扣款。B 描述的是吞吐量，C 是并发正确性，D 是延迟稳定性。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-distributed-systems-q-13",
+      "mod-distributed-systems-q-8"
+    ]
   }
 ]

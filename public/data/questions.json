@@ -67,8 +67,10 @@
       "leader选举"
     ],
     "difficulty": "medium",
-    "chapter": "mod-distributed-systems-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-distributed-systems-c-2",
+    "knowledge_points": [
+      "ds-kp-0007"
+    ],
     "estimated_time": 3
   },
   {
@@ -103,8 +105,10 @@
       "2PC"
     ],
     "difficulty": "medium",
-    "chapter": "mod-distributed-systems-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-distributed-systems-c-3",
+    "knowledge_points": [
+      "ds-kp-0009"
+    ],
     "estimated_time": 3
   },
   {
@@ -140,7 +144,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-distributed-systems-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0013"
+    ],
     "estimated_time": 4
   },
   {
@@ -176,7 +182,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-distributed-systems-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0012"
+    ],
     "estimated_time": 2
   },
   {
@@ -211,8 +219,10 @@
       "事件排序"
     ],
     "difficulty": "hard",
-    "chapter": "mod-distributed-systems-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-distributed-systems-c-1",
+    "knowledge_points": [
+      "ds-kp-0014"
+    ],
     "estimated_time": 4
   },
   {
@@ -247,7 +257,7 @@
       "理论基础"
     ],
     "difficulty": "easy",
-    "chapter": "mod-distributed-systems-c-3",
+    "chapter": "mod-distributed-systems-c-1",
     "knowledge_points": [],
     "estimated_time": 2
   },
@@ -320,7 +330,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-distributed-systems-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0010"
+    ],
     "estimated_time": 3
   },
   {
@@ -355,8 +367,10 @@
       "Saga"
     ],
     "difficulty": "medium",
-    "chapter": "mod-distributed-systems-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-distributed-systems-c-3",
+    "knowledge_points": [
+      "ds-kp-0009"
+    ],
     "estimated_time": 3
   },
   {
@@ -392,7 +406,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-distributed-systems-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0015"
+    ],
     "estimated_time": 3
   },
   {
@@ -464,7 +480,7 @@
       "幂等性"
     ],
     "difficulty": "easy",
-    "chapter": "mod-distributed-systems-c-1",
+    "chapter": "mod-distributed-systems-c-3",
     "knowledge_points": [],
     "estimated_time": 2
   },
@@ -501,7 +517,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-distributed-systems-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0007"
+    ],
     "estimated_time": 4
   },
   {
@@ -577,7 +595,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-distributed-systems-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0007"
+    ],
     "estimated_time": 4
   },
   {
@@ -653,7 +673,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-distributed-systems-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0009"
+    ],
     "estimated_time": 3
   },
   {
@@ -729,7 +751,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-distributed-systems-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0007"
+    ],
     "estimated_time": 2
   },
   {
@@ -748,7 +772,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-distributed-systems-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0013"
+    ],
     "estimated_time": 2
   },
   {
@@ -767,7 +793,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-distributed-systems-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "ds-kp-0007"
+    ],
     "estimated_time": 2
   }
 ]

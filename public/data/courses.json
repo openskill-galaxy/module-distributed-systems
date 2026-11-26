@@ -1,71 +1,65 @@
 [
   {
     "id": "mod-distributed-systems-c-1",
-    "title": "分布式系统基础 架构原理与初始化",
+    "title": "网络分区与一致性保证 / 区分副本一致性与事件顺序",
     "slug": "course-1",
-    "summary": "深度探索 分布式系统基础 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖CAP定理、理论基础、网络分区、一致性模型、逻辑时钟、事件排序。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 64,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-distributed-systems-l-1",
       "mod-distributed-systems-l-2"
     ],
     "tags": [
-      "分布式系统",
-      "CAP",
-      "一致性",
-      "Raft",
-      "分布式事务",
-      "分布式锁",
-      "服务发现",
-      "高可用"
+      "CAP定理",
+      "理论基础",
+      "网络分区",
+      "一致性模型",
+      "逻辑时钟",
+      "事件排序"
     ]
   },
   {
     "id": "mod-distributed-systems-c-2",
-    "title": "分布式系统基础 核心机制与开发实战",
+    "title": "Raft 的选举与日志复制 / 副本读写的 Quorum 条件",
     "slug": "course-2",
-    "summary": "掌握 分布式系统基础 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖Raft、leader选举、日志复制、Quorum、副本一致性。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 64,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-distributed-systems-l-3",
       "mod-distributed-systems-l-4"
     ],
     "tags": [
-      "分布式系统",
-      "CAP",
-      "一致性",
       "Raft",
-      "分布式事务",
-      "分布式锁",
-      "服务发现",
-      "高可用"
+      "leader选举",
+      "日志复制",
+      "Quorum",
+      "副本一致性"
     ]
   },
   {
     "id": "mod-distributed-systems-c-3",
-    "title": "分布式系统基础 高级优化与生产部署",
+    "title": "分布式事务的提交与补偿 / 消息重投与幂等设计",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖分布式事务、2PC、Saga、消息队列、投递语义、幂等性、可靠性设计。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 64,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-distributed-systems-l-5",
       "mod-distributed-systems-l-6"
     ],
     "tags": [
-      "分布式系统",
-      "CAP",
-      "一致性",
-      "Raft",
       "分布式事务",
-      "分布式锁",
-      "服务发现",
-      "高可用"
+      "2PC",
+      "Saga",
+      "消息队列",
+      "投递语义",
+      "幂等性",
+      "可靠性设计"
     ]
   }
 ]

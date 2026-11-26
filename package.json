@@ -2,7 +2,7 @@
   "name": "openskill-module-distributed-systems",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "面向后端和架构学习者",
   "type": "module",
   "scripts": {
     "dev": "vite",
